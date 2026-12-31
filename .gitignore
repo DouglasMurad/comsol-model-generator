@@ -7,6 +7,6 @@
 !/generate.py
 !/sweep.json
 !/tests/test_generator.py
-!/docs/matrix.svg
+!/docs/sweep.png
 !/docs/validation.md
 !/.github/workflows/tests.yml

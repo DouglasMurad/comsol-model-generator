@@ -2,9 +2,11 @@
 
 Generate a set of unsolved COMSOL models from a JSON parameter sweep. Preview the cases without COMSOL, then build each model and reopen it to check the saved settings. An optional verification run compares the electric field at the sphere centre with the analytical prediction.
 
-![Four planned dielectric spheres with two radii and two relative permittivities. Their predicted centre fields are 750 and 500 kV/m.](docs/matrix.svg)
+![COMSOL field maps for two sphere radii and two relative permittivities. The field is weaker inside each sphere and stronger near its poles.](docs/sweep.png)
 
-The default example changes radius and relative permittivity independently. Doubling the permittivity from 2 to 4 reduces the predicted centre field from 750 to 500 kV/m. Changing the radius alone leaves it unchanged. This makes the example useful for catching parameter mix-ups.
+The four default models were solved separately in COMSOL for this figure. Colour shows the electric-field magnitude relative to the applied field on the central XZ plane. The curves trace electric field lines. All four panels share the same scale.
+
+Reading across each row, increasing relative permittivity from 2 to 4 reduces the predicted centre field from 750 to 500 kV/m. Reading down each column, increasing the radius changes the extent of the disturbed field while the predicted centre value stays the same.
 
 ## Preview without COMSOL
 
