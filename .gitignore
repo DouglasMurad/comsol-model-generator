@@ -1,0 +1,12 @@
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SphereFactory.java
+!/generate.py
+!/sweep.json
+!/tests/test_generator.py
+!/docs/matrix.svg
+!/docs/validation.md
+!/.github/workflows/tests.yml

@@ -1,0 +1,6 @@
+{
+  "radius_um": [0.75, 1.0],
+  "relative_permittivity": [2, 4],
+  "centre_x_um": [0],
+  "field_MV_m": [1]
+}
